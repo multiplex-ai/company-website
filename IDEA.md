@@ -40,11 +40,6 @@ For SMBs without QA orgs:
 - Describe intent → run repeatedly → get evidence-first reports
 - Outcome-first: confidence + shareable proof
 
-## Assets Included
-This static site package includes **rendered images from your PDFs**:
-- `How to use Muggle AI.pdf` (page render snapshots)
-- `Muggle Test One-pager (English).pdf` (page render snapshots)
-
 ## How to run locally
 Open `index.html` directly in a browser, or serve the folder:
 
