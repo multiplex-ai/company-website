@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug with SWA CLI",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:4280",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "swa start"
+    },
+    {
+      "name": "Debug with Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:4280",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "swa start"
+    },
+    {
+      "name": "Attach to Browser (SWA already running)",
+      "type": "chrome",
+      "request": "attach",
+      "url": "http://localhost:4280",
+      "webRoot": "${workspaceFolder}",
+      "port": 9222
+    }
+  ]
+}
