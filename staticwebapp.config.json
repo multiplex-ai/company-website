@@ -1,14 +1,11 @@
 {
-  "navigationFallback": {
-    "rewrite": "/index.html",
-    "exclude": ["/*.{css,svg,js,png,jpg,jpeg,gif,ico,webp,woff,woff2}"]
-  },
-  "responseOverrides": {
-    "404": {
-      "rewrite": "/index.html",
-      "statusCode": 404
+  "routes": [
+    {
+      "route": "/download",
+      "redirect": "/",
+      "statusCode": 301
     }
-  },
+  ],
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
