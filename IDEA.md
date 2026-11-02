@@ -5,7 +5,7 @@
 
 We ship products on a shared agentic framework:
 - **Muggle AI** (consumer): create AI agents with customized skills using a **visualized teaching studio**.
-- **Muggle Test** (SMB): use the same agentic foundation to reduce the **cost and efficiency pain** of web testing for under-resourced teams.
+- **Muggle Test** (SMB): an acceptance test agent that keeps your AI agent team building to your taste.
 
 ## Suggested Site Map
 - `/` Home
