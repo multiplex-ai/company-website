@@ -1,67 +1,52 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy • Multiplex AI</title>
-  <meta name="description" content="Privacy policy for Multiplex AI." />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Privacy — Multiplex AI</title>
+  <meta name="description" content="Privacy policy for Multiplex AI."/>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
 </head>
 <body>
-  <header class="header">
-    <div class="container header__inner">
-      <div class="brand">
-        <div class="brand__mark" aria-hidden="true">M</div>
-        <div class="brand__text">
-          <div class="brand__name">Multiplex AI</div>
-          <div class="brand__tag">Privacy</div>
-        </div>
-      </div>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html#overview">Home</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
+<div class="nav">
+  <div class="inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo-no-background.svg" alt="Multiplex AI logo"/>
+    </a>
+    <div class="links">
+      <a href="index.html">Home</a><a href="pages/platform.html">Platform</a><a href="pages/muggle-ai.html">Muggle AI</a><a href="pages/muggle-test.html">Muggle Test</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a>
     </div>
-  </header>
+  </div>
+</div>
+<main class="container">
 
-  <main class="section">
-    <div class="container">
-      <h1>Privacy</h1>
-      <p class="lead">This is a simple informational website.</p>
+<section class="card"><div class="pad">
+  <h1 class="h-title" style="font-size:36px;margin-top:4px">Privacy</h1>
+  <p class="h-sub" style="max-width:78ch">This is a simple informational website.</p>
 
-      <h2>What we collect</h2>
-      <p>
-        We do not intentionally collect personal information on this site.
-        If you contact us by email, we will receive the information you include in your message.
-      </p>
+  <h2>What we collect</h2>
+  <p style="color:var(--muted);max-width:78ch">
+    We do not intentionally collect personal information on this site.
+    If you contact us by email, we will receive the information you include in your message.
+  </p>
 
-      <h2>Cookies</h2>
-      <p>
-        This site does not set cookies by default. If you add analytics in the future, update this page accordingly.
-      </p>
+  <h2>Cookies</h2>
+  <p style="color:var(--muted);max-width:78ch">
+    This site does not set cookies by default. If you add analytics in the future, update this page accordingly.
+  </p>
 
-      <h2>Contact</h2>
-      <p>
-        Questions? Email <a href="mailto:contacts@multiplex-ai.com">contacts@multiplex-ai.com</a>.
-      </p>
+  <h2>Contact</h2>
+  <p style="color:var(--muted);max-width:78ch">
+    Questions? Email <a href="mailto:contacts@muggle-ai.com">contacts@muggle-ai.com</a>.
+  </p>
 
-      <p class="micro">Last updated: <span id="d"></span></p>
-    </div>
-  </main>
+  <p style="color:var(--muted)">Last updated: November 2, 2026</p>
+</div></section>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div>© <span id="year"></span> Multiplex AI</div>
-      <div class="footer__links">
-        <a href="index.html#overview">Home</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    document.getElementById("d").textContent = new Date().toLocaleDateString(undefined, { year:"numeric", month:"long", day:"numeric" });
-  </script>
+<div class="footer">
+  © 2026 Multiplex AI LLC
+</div>
+</main>
 </body>
 </html>
