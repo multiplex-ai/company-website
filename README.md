@@ -2,6 +2,18 @@
 
 Open `index.html` in a browser.
 
+## Workshop quick start
+
+Needs Git and Node.js 18 or newer, on macOS, Linux or Windows.
+
+```bash
+gh repo fork multiplex-ai/company-website --clone
+cd company-website
+npm start
+```
+
+`npm start` serves the site at http://localhost:8000 (or the next free port) with the same routing rules and headers as production, and points GitHub CLI at your fork so an agent's pull request lands there. No GitHub CLI? Fork on GitHub, `git clone` your fork, then `npm start`.
+
 ## Local dev
 
 ### Simple HTTP server

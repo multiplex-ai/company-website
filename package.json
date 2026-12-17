@@ -1,0 +1,11 @@
+{
+  "name": "company-website",
+  "private": true,
+  "description": "multiplex-ai.com company website",
+  "scripts": {
+    "start": "node workshop/start.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
